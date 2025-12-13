@@ -1,0 +1,51 @@
+project:
+  type: book
+  output-dir: docs
+
+
+book:
+  title: "Reloj inteligente IoT basado en tecnologías abiertas para la recopilación de datos de confort térmico"
+  output-file: "Tesis"
+  author:
+    name: Julio César Landa López
+    email: landajulioc@gmail.com
+  date: "12/06/2024"
+  
+
+  comments:
+    hypothesis:
+      theme: classic
+
+  chapters:
+    - index.qmd
+    - Capitulos/intro.qmd
+    - Capitulos/confort_termico.qmd
+    - Capitulos/desarrollo.qmd
+    - Capitulos/resultados.qmd
+    - Capitulos/references.qmd
+
+bibliography: Referencias/references.bib
+biblio-style: plain
+
+lang: es
+language:
+  title-block-author-single: "Autor"
+format:
+  html:
+    theme: cosmo
+    fontsize: 1.2em
+    smooth-scroll: true
+    comments:
+      hypothesis: 
+        theme: clean
+
+  pdf:
+    documentclass: scrreport
+    link-citations: true
+    lof: true
+    lot: true
+    header-includes: |
+      \usepackage{pdfpages}
+      \renewcommand{\maketitle}{}
+    include-before: 
+      - \includepdf{portada-tesis.pdf}
