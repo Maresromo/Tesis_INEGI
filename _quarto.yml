@@ -34,14 +34,3 @@ format:
     comments:
       hypothesis: 
         theme: clean
-
-  pdf:
-    documentclass: scrreport
-    link-citations: true
-    lof: true
-    lot: true
-    header-includes: |
-      \usepackage{pdfpages}
-      \renewcommand{\maketitle}{}
-    include-before: 
-      - \includepdf{portada-tesis.pdf}
