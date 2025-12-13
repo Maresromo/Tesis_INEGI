@@ -4,12 +4,12 @@ project:
 
 
 book:
-  title: "Reloj inteligente IoT basado en tecnologías abiertas para la recopilación de datos de confort térmico"
+  title: "DESARROLLO DE UNA METODOLOGÍA PARA EVALUAR EL DESEMPEÑO TÉRMICO DE VIVIENDAS EN MÉXICO, CASO DE ESTUDIO: SAN FRANCISCO DE CAMPECHE"
   output-file: "Tesis"
   author:
-    name: Julio César Landa López
-    email: landajulioc@gmail.com
-  date: "12/06/2024"
+    name: Erick Jahir Romo Eligio
+    email: roelej@ier.unam.mx
+  date: "12/06/2025"
   
 
   comments:
@@ -19,10 +19,6 @@ book:
   chapters:
     - index.qmd
     - Capitulos/intro.qmd
-    - Capitulos/confort_termico.qmd
-    - Capitulos/desarrollo.qmd
-    - Capitulos/resultados.qmd
-    - Capitulos/references.qmd
 
 bibliography: Referencias/references.bib
 biblio-style: plain
